@@ -70,6 +70,11 @@ root@gitlab-server:/opt/kanban# wget https://github.com/leanlabsio/kanban/releas
 
 **NOTE: Here you can directly fetch from  the LeanLabs GitHub repository: https://github.com/leanlabsio/kanban**
 
+Make the binary executable:
+```
+root@gitlab-server:/opt/kanban# chmod +x kanban_x86_64_linux
+```
+
 ## Install Redis server
 We install the `redis-server` package (please refer to http://kanban.leanlabs.io/docs/installation/binary):
 ```
